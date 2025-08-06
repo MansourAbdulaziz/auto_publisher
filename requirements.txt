@@ -1,5 +1,6 @@
-pydrive2
-schedule
-google-api-python-client
-google-auth-httplib2
-google-auth-oauthlib
+google-auth-oauthlib==1.2.0
+google-api-python-client==2.111.0
+google-auth-httplib2==0.2.0
+schedule==1.2.0
+tenacity==8.2.3
+python-dotenv==1.0.1

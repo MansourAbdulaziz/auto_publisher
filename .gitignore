@@ -1,0 +1,6 @@
+*.pickle
+*.json
+app.log
+published/
+short_videos/
+long_videos/
